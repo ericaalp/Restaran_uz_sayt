@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restoran</title>
+    <link rel="stylesheet" href="CSS/stayle.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- loader start -->
+    <div class="loader">
+      <div class="loader-icon">
+        <i class="fa-solid fa-utensils"></i>
+      </div>
+      <p>Restoran</p>
+      <div class="loader-span">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+    <!-- loader end -->
+
+    <!-- Shoping cart start -->
+    <div class="shopping-cart" id="shoppingCart">
+      <!-- header start -->
+      <div class="shopping-cart-header">
+        <h2>Review your Cart</h2>
+        <i class="fa-solid fa-xmark" id="closeCart"></i>
+      </div>
+      <!-- header end -->
+
+      <!-- body shop sratr -->
+      <div class="shopping-cart-body">
+        <!-- item 1 -->
+        <div class="shopping-item">
+          <div class="item-img">
+            <img src="IMG/product-2a.jpg" alt="item 1" />
+          </div>
+
+          <div class="item-details">
+            <h3>The Cracker Barrel's Country Boy Breakfast</h3>
+
+            <div class="shopping-cart-counter">
+              <i class="fa-solid fa-minus"></i>
+              <span>1</span>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </div>
+
+          <div class="item-price">
+            <p>$25.0</p>
+          </div>
+        </div>
+        <!-- item 1 -->
+        <!-- item 2 -->
+        <div class="shopping-item">
+          <div class="item-img">
+            <img src="IMG/product-2b.jpg" alt="item 1" />
+          </div>
+
+          <div class="item-details">
+            <h3>Old Timer's Meat Breakfast</h3>
+
+            <div class="shopping-cart-counter">
+              <i class="fa-solid fa-minus"></i>
+              <span>1</span>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </div>
+
+          <div class="item-price">
+            <p>$12.0</p>
+          </div>
+        </div>
+        <!-- item 2 -->
+        <!-- item 3 -->
+        <div class="shopping-item">
+          <div class="item-img">
+            <img src="IMG/product-2c.jpg" alt="item 1" />
+          </div>
+
+          <div class="item-details">
+            <h3>Uncle Herschel's Favorite</h3>
+
+            <div class="shopping-cart-counter">
+              <i class="fa-solid fa-minus"></i>
+              <span>1</span>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </div>
+
+          <div class="item-price">
+            <p>$25.0</p>
+          </div>
+        </div>
+        <!-- item 3 -->
+        <!-- item 4 -->
+        <div class="shopping-item">
+          <div class="item-img">
+            <img src="IMG/product-2d.jpg" alt="item 1" />
+          </div>
+
+          <div class="item-details">
+            <h3>Grandpa's Country Fried Breakfast</h3>
+
+            <div class="shopping-cart-counter">
+              <i class="fa-solid fa-minus"></i>
+              <span>1</span>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </div>
+
+          <div class="item-price">
+            <p>$30.0</p>
+          </div>
+        </div>
+        <!-- item 4 -->
+      </div>
+      <!-- body shop end -->
+
+      <!-- shopping futer start -->
+      <div class="shopping-card-footer">
+        <div class="shoping-cart-layout">
+          <div class="shoping-cart-layout-l">
+            <h4>Subtotal</h4>
+            <p>Shipping & taxes calculated at checkout</p>
+          </div>
+
+          <div class="shoping-cart-layout-r">
+            <p>$ 92.0</p>
+          </div>
+        </div>
+
+        <div class="shopping-footer-buttons">
+          <a href="">CHECKOUT</a>
+          <a href="">CONTINIUS SHOPPING</a>
+        </div>
+      </div>
+      <!-- shopping futer end -->
+    </div>
+    <!-- Shoping cart end -->
+
+    <!-- search start -->
+
+    <div class="search-cart" id="search-cart">
+      <div class="search-cart-header">
+        <i class="fa-solid fa-xmark" onclick="add()"></i>
+      </div>
+
+      <div class="search-input">
+        <input type="text" placeholder="Enter eny text here..." />
+        <button class="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- search end -->
+
+    <!-- header start -->
+    <header id="home">
+      <div class="container">
+        <div class="logo">
+          <i class="fa-solid fa-utensils"></i>
+          <h1>Restoran</h1>
+        </div>
+
+        <div class="menus">
+          <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">RESERVATION</a></li>
+            <li><a href="#">MENU</a></li>
+            <li><a href="#">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <div class="icons">
+          <i class="fa-solid fa-magnifying-glass" onclick="add()"></i>
+          <i class="fa-solid fa-bag-shopping" id="cartBtn"></i>
+        </div>
+      </div>
+    </header>
+    <!-- header end -->
+
+    <!-- main start -->
+    <main>
+      <!-- banner start -->
+      <section class="banner">
+        <div class="container">
+          <div class="l-content" data-aos="fade-right">
+            <h1>
+              Enjoy Our <br />
+              Delicious Meal
+            </h1>
+
+            <p>
+              Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu
+              diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet
+              lorem sit clita duo justo magna dolore erat amet
+            </p>
+
+            <a href="#">Book a table</a>
+          </div>
+          <div class="r-content" data-aos="fade-left">
+            <img src="IMG/banner-img.png" alt="" />
+          </div>
+        </div>
+      </section>
+      <!-- banner end -->
+
+      <!-- services start -->
+      <section class="services">
+        <div class="container">
+          <div class="service-content">
+            <div class="service-icon">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <h5>Master Chefs</h5>
+            <p>
+              Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet
+              diam
+            </p>
+          </div>
+
+          <div class="service-content">
+            <div class="service-icon">
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <h5>Quality Food</h5>
+            <p>
+              Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet
+              diam
+            </p>
+          </div>
+
+          <div class="service-content">
+            <div class="service-icon">
+              <i class="fa-solid fa-cart-plus"></i>
+            </div>
+            <h5>Online Order</h5>
+            <p>
+              Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet
+              diam
+            </p>
+          </div>
+
+          <div class="service-content">
+            <div class="service-icon">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <h5>24/7 Service</h5>
+            <p>
+              Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet
+              diam
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Yuqoriga qaytish tugmasi -->
+      <div class="container">
+        <div class="scrol" id="scrol">
+          <i class="fa-solid fa-chevron-up"></i>
+        </div>
+      </div>
+      <!-- services end -->
+
+      <!-- About start -->
+      <section class="about">
+        <div class="container">
+          <div class="about-left">
+            <div class="about-image">
+              <img src="IMG/about-1.jpg" alt="about 1" />
+            </div>
+            <div class="about-image">
+              <img src="IMG/about-2.jpg" alt="about 2" />
+            </div>
+            <div class="about-image">
+              <img src="IMG/about-3.jpg" alt="about 3" />
+            </div>
+            <div class="about-image">
+              <img src="IMG/about-4.jpg" alt="about 4" />
+            </div>
+          </div>
+
+          <div class="about-right" data-aos="fade-right">
+            <h5>About Us</h5>
+            <h2>Welcome to <i class="fa-solid fa-utensils"></i> Restoran</h2>
+            <p>
+              Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu
+              diam amet diam et eos erat ipsum et lorem et sit, sed stet lorem
+              sit.
+            </p>
+
+            <p>
+              Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu
+              diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet
+              lorem sit clita duo justo magna dolore erat amet
+            </p>
+
+            <div class="about-right-container">
+              <div class="about-right-container-l">
+                <h1>15</h1>
+                <div class="container-ps">
+                  <p>Yers of</p>
+                  <h6>Experience</h6>
+                </div>
+              </div>
+
+              <div class="about-right-container-l">
+                <h1>50</h1>
+                <div class="container-ps">
+                  <p>Papular</p>
+                  <h6>Master Chefs</h6>
+                </div>
+              </div>
+            </div>
+            <a href="#">Read More</a>
+          </div>
+        </div>
+      </section>
+      <!-- About end -->
+
+      <!-- Our menu start -->
+      <section class="our-menu">
+        <div class="container">
+          <!-- Section title start -->
+          <div class="section-title">
+            <h5>Our Menu</h5>
+            <h2>Tasty And Good Price</h2>
+          </div>
+          <!-- Section title end -->
+          <!-- Slider icon start -->
+          <div class="slider-menus">
+            <div class="slider-indicators">
+              <div class="indicators-icons">
+                <i class="fas fa-coffee"></i>
+              </div>
+              <div class="indicators-title">
+                <h5>Brekfast</h5>
+              </div>
+            </div>
+
+            <div class="slider-indicators">
+              <div class="indicators-icons">
+                <i class="fas fa-utensils"></i>
+              </div>
+              <div class="indicators-title">
+                <h5>Lunch</h5>
+              </div>
+            </div>
+
+            <div class="slider-indicators">
+              <div class="indicators-icons">
+                <i class="fas fa-hamburger"></i>
+              </div>
+              <div class="indicators-title">
+                <h5>Dinner</h5>
+              </div>
+            </div>
+
+            <div class="slider-indicators">
+              <div class="indicators-icons">
+                <i class="fas fa-ice-cream"></i>
+              </div>
+              <div class="indicators-title">
+                <h5>Desserts</h5>
+              </div>
+            </div>
+
+            <div class="slider-indicators">
+              <div class="indicators-icons">
+                <i class="fa-solid fa-martini-glass-citrus"></i>
+              </div>
+              <div class="indicators-title">
+                <h5>Drink</h5>
+              </div>
+            </div>
+          </div>
+          <!-- Slider icon end -->
+
+          <!-- Meals start -->
+          <div class="sliders" id="our-menus">
+            <!-- Slider 1 -->
+            <div class="our-meal">
+              <div class="our-meal-left">
+                <img src="IMG/our-meal-dessert.jpg" alt="slider deserts" />
+              </div>
+              <div class="our-meal-right">
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>The Cracker Barrel's Country Boy Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 25.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Uncle Herschel's Favorite</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 45.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Grandpa's Country Fried Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 30.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Old Timer's Meat Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 12.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Chinese Chicken Bread Spicy Soup</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 12.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Slider 1 -->
+
+            <!-- Slider 2 -->
+            <div class="our-meal">
+              <div class="our-meal-left">
+                <img src="IMG/our-meal-lunch.jpg" alt="slider deserts" />
+              </div>
+              <div class="our-meal-right">
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>The Cracker Barrel's Country Boy Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 25.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Uncle Herschel's Favorite</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 45.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Grandpa's Country Fried Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 30.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Old Timer's Meat Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 12.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Chinese Chicken Bread Spicy Soup</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 12.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Slider 2 -->
+            <!-- Slider 3 -->
+            <div class="our-meal">
+              <div class="our-meal-left">
+                <img src="IMG/our-meal-dinner.jpg" alt="slider deserts" />
+              </div>
+              <div class="our-meal-right">
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>The Cracker Barrel's Country Boy Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 25.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Uncle Herschel's Favorite</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 45.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Grandpa's Country Fried Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 30.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Old Timer's Meat Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 12.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Chinese Chicken Bread Spicy Soup</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 12.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Slider 3 -->
+            <!-- Slider 4 -->
+            <div class="our-meal">
+              <div class="our-meal-left">
+                <img src="IMG/our-meal-dessert.jpg" alt="slider deserts" />
+              </div>
+              <div class="our-meal-right">
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>The Cracker Barrel's Country Boy Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 25.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Uncle Herschel's Favorite</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 45.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Grandpa's Country Fried Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 30.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Old Timer's Meat Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 12.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Chinese Chicken Bread Spicy Soup</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 12.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Slider 4 -->
+            <!-- Slider 5 -->
+            <div class="our-meal">
+              <div class="our-meal-left">
+                <img src="IMG/our-meal-dessert.jpg" alt="slider deserts" />
+              </div>
+              <div class="our-meal-right">
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>The Cracker Barrel's Country Boy Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 25.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Uncle Herschel's Favorite</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 45.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Grandpa's Country Fried Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 30.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Old Timer's Meat Breakfast</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 12.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="item-wrapper">
+                  <div class="item-left">
+                    <h5>Chinese Chicken Bread Spicy Soup</h5>
+                    <p>
+                      Duis aute irure dolor in reprehenderit in voluptate velit
+                      esse cillum
+                    </p>
+                  </div>
+                  <div class="item-right">
+                    <span class="item-price">$ 12.0</span>
+                    <div class="item-btn">
+                      <a href="#">ORDER</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Slider 5 -->
+          </div>
+          <!-- Meals end -->
+        </div>
+      </section>
+      <!-- Our menu end -->
+
+      <!-- customer start -->
+      <section class="customer">
+        <div class="container">
+          <div class="customer-header">
+            <p>Testimonial</p>
+            <h5>Our Customer Says</h5>
+          </div>
+          <div class="customer-middle">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Laudantium perferendis laboriosam nesciunt enim eum nulla
+              provident sed! Laudantium nostrum quos expedita accusantium
+              suscipit, amet quia maxime!
+            </p>
+            <div class="customer-name">
+              <span id="span1">TIMOTHY DOE</span>
+              <span id="span2">| Customer</span>
+            </div>
+          </div>
+          <div class="customer-footer">
+            <img src="/IMG/customer-1.jpg" alt="customer-1" />
+            <img src="/IMG/customer-2.jpg" alt="customer-2" />
+            <img src="/IMG/customer-3.jpg" alt="customer-3" />
+          </div>
+        </div>
+      </section>
+      <!-- customer end -->
+
+      <!-- Make A Reservation start -->
+      <section class="reservation">
+          <div class="left-reservation">
+            <div class="container">
+             <div class="reservation-container">
+               <div class="left-reservation-title">
+              <h2>Make A Reservation</h2>
+              <p>You can call us directly at <span> 225-88888</span></p>
+            </div>
+            <div class="reservation-content">
+              <div class="left-reservation-container">
+                <div class="reservation-number">
+                  <i class="fa-solid fa-phone"></i>
+                  <span>|</span>
+                  <input type="phone" placeholder="Number" />
+                </div>
+                <div class="reservation-date">
+                  <i class="fa-solid fa-calendar"></i>
+                  <span>|</span>
+                  <input type="date" />
+                </div>
+              </div>
+              <div class="right-reservation-container">
+                <div class="reservativ-person">
+                  <i class="fa-solid fa-person"></i>
+                  <span>|</span>
+                  <select>
+                    <option>1 Person</option>
+                    <option>2 People</option>
+                    <option>3 People</option>
+                    <option>4 People</option>
+                    <option>5 People</option>
+                    <option>6 People</option>
+                    <option>7 People</option>
+                    <option>8 People</option>
+                    <option>9 People</option>
+                    <option>10 People</option>
+                  </select>
+                </div>
+                <div class="reservativ-time">
+                  <i class="fa-solid fa-clock"></i>
+                  <span>|</span>
+                  <select>
+                    <option>7:00 AM</option>
+                    <option>8:00 AM</option>
+                    <option>9:00 AM</option>
+                    <option>10:00 AM</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="reservativ-btn">
+              <a href="#">FIND TABLE</a>
+            </div>
+             </div>
+            </div>
+          </div>
+          <div class="right-reservation">
+            <img src="IMG/about-5.jpg" alt="about-5" />
+          </div>
+      </section>
+      <!-- Make A Reservation end -->
+
+      <!-- Our Service start    -->
+      <section class="our-service">
+        <div class="container">
+          <div class="our-service-title">
+            <h5>Our Service</h5>
+            <h2>What We Focus On</h2>
+          </div>
+          <div class="our-service-container">
+            <div class="our-service-content">
+              <div class="our-service-box">
+                <span>1</span>
+                <i class="fa-solid fa-utensils"></i>
+              </div>
+              <h5>Reservation</h5>
+              <p>
+                Lorem ipsum dolor sit amet, tong <br />
+                consecteturto sed eiusmod incididunt <br />
+                utote labore et
+              </p>
+            </div>
+            <div class="our-service-content">
+              <div class="our-service-box">
+                <span>2</span>
+                <i class="fa-solid fa-wine-glass-empty"></i>
+              </div>
+              <h5>Reservation</h5>
+              <p>
+                Lorem ipsum dolor sit amet, tong <br />
+                consecteturto sed eiusmod incididunt <br />
+                utote labore et
+              </p>
+            </div>
+            <div class="our-service-content">
+              <div class="our-service-box">
+                <span>3</span>
+                <i class="fa-solid fa-house"></i>
+              </div>
+              <h5>Reservation</h5>
+              <p>
+                Lorem ipsum dolor sit amet, tong <br />
+                consecteturto sed eiusmod incididunt <br />
+                utote labore et
+              </p>
+            </div>
+            <div class="our-service-content">
+              <div class="our-service-box">
+                <span>4</span>
+                <i class="fa-solid fa-motorcycle"></i>
+              </div>
+              <h5>Reservation</h5>
+              <p>
+                Lorem ipsum dolor sit amet, tong <br />
+                consecteturto sed eiusmod incididunt <br />
+                utote labore et
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Our Service end -->
+
+      <!-- Our Gallery start -->
+      <section class="our_gallery">
+        <div class="container">
+          <div class="our-gallery-title">
+            <h5>Our Gallery</h5>
+            <p>Fooday Hot Dishes</p>
+          </div>
+          <div class="our-gallery-fon">
+            <img src="IMG/galeriya-1.jpg" alt="galeriya-1" />
+            <img src="IMG/galeriya-2.jpg" alt="galeriya-2" />
+            <img src="IMG/galeriya-3.jpg" alt="galeriya-3" />
+            <img src="IMG/galeriya-4.jpg" alt="galeriya-4" />
+            <img src="IMG/galeriya-5.jpg" alt="galeriya-5" />
+            <img src="IMG/galeriya-6.jpg" alt="galeriya-6" />
+          </div>
+        </div>
+      </section>
+      <!-- Our Gallery end -->
+
+      <!-- Updated from start -->
+       <section class="updated-from">
+        <div class="container">
+         <div class="admin-container">
+           <div class="updated-from-title">
+            <h5>Updated from</h5>
+            <p>Our Featured Blog</p>
+          </div>
+          <div class="updated-from-container">
+
+            <div class="post-by-admin">
+              <div class="admin-header">
+                <i class="fa-solid fa-eye"></i>
+                <span>18</span>
+                <span id="belgi">|</span>
+                <i class="fa-solid fa-message"></i>
+                <span>18</span>
+                <span id="belgi">|</span>
+                <p>Post By Admin</p>
+              </div>
+              <div class="admin-img">
+                <img src="IMG/blog-grid-1.jpg" alt="admin-img-1">
+                <p>12 Jun</p>
+              </div>
+              <div class="admin-footer">
+                <h2>How To Cook The Spicy Chinese Noodle For Cold Weather</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+              <div class="updated-from-btn">
+            <a href="#">Read More >></a>
+          </div>
+            </div>
+
+            <div class="post-by-admin">
+              <div class="admin-header">
+                <i class="fa-solid fa-eye"></i>
+                <span>18</span>
+                <span id="belgi">|</span>
+                <i class="fa-solid fa-message"></i>
+                <span>18</span>
+                <span id="belgi">|</span>
+                <p>Post By Admin</p>
+              </div>
+              <div class="admin-img">
+                <img src="IMG/blog-grid-1-1.jpg" alt="admin-img-1">
+                <p>12 Jun</p>
+              </div>
+              <div class="admin-footer">
+                <h2>How To Cook The Spicy Chinese Noodle For Cold Weather</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+              <div class="updated-from-btn">
+            <a href="#">Read More >></a>
+          </div>
+            </div>
+
+            <div class="post-by-admin">
+              <div class="admin-header">
+                <i class="fa-solid fa-eye"></i>
+                <span>18</span>
+                <span id="belgi">|</span>
+                <i class="fa-solid fa-message"></i>
+                <span>18</span>
+                <span id="belgi">|</span>
+                <p>Post By Admin</p>
+              </div>
+              <div class="admin-img">
+                <img src="IMG/blog-grid-1-2.jpg" alt="admin-img-1">
+                <p>12 Jun</p>
+              </div>
+              <div class="admin-footer">
+                <h2>How To Cook The Spicy Chinese Noodle For Cold Weather</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+              <div class="updated-from-btn">
+                 <a href="#">Read More >></a>
+              </div>
+            </div>
+          </div>
+          
+         </div>
+        </div>
+       </section>
+      <!-- Updated from end -->
+
+      <!-- Footer start -->
+      <section class="restoran_footer">
+        <div class="container">
+          <div class="left-footer">
+            <div class="left-footer_title">
+              <div class="left_footer_l_title">
+                <i class="fa-solid fa-utensils"></i>
+                <h2>Restoran</h2>
+              </div>
+              <div class="left_footer_r_title">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-pinterest"></i>
+                <i class="fa-brands fa-google-plus"></i>
+              </div>
+            </div>
+            <div class="left_footer_content">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat Duis aute irure dolor
+              </p>
+            </div>
+            <div class="left_footer_location">
+              <div class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                <h5>157 White Oak Drive Kansas City <br> 689 Lynn Street South Boston</h5>
+                
+              </div>
+
+              <div class="location">
+               <i class="fa-solid fa-tablet-button"></i>
+                <h5>(617)-276-8031 <br> (617)-276-8031</h5>
+              </div>
+
+              <div class="location">
+                <i class="fa-solid fa-envelope"></i>
+                <h5>admin@fooday.com <br> support@fooday.com</h5>
+                
+              </div>
+            </div>
+          </div>
+
+          <div class="right-footer">
+            <div class="right-content">
+              <h1>Open Hour</h1>
+              <p>Tuesday: .......................... 7AM - 9PM</p>
+              <p>Wednesday: ..................... 7AM - 9PM</p>
+              <p>Thursday: ......................... 7AM - 9PM</p>
+              <p>Friday: ............................... 7AM - 9PM</p>
+              <p>Saturday: ........................... 7AM - 9PM</p>
+              <p>Sunday: ............................. 7AM - 9PM</p>
+              <p>Monday: ............................. Close</p>
+              <h2>Reservation</h2>
+              <h2>Numbers</h2>
+              <h3>(617)-276-8031</h3>
+            </div>
+          </div>
+        </div>
+        <p>© 2025 Restoran. All rights reserved. Design by Muhammad Shabbir</p>
+      </section>
+      <!-- Footer end -->
+    </main>
+    <!-- main and -->
+
+    <script src="JS/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  </body>
+</html>
